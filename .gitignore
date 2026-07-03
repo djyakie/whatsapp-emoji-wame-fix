@@ -1,0 +1,11 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (only if you add JS tooling later)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
